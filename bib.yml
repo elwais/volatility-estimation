@@ -1,0 +1,100 @@
+# References cited in presentation.typ.
+# Hayagriva format; see https://raw.githubusercontent.com/typst/hayagriva/refs/heads/main/docs/file-format.md
+
+L3MREPRP:
+  type: article
+  title: "Stochastic Volatility: Likelihood Inference and Comparison with ARCH Models"
+  author:
+  - Kim, Sangjoon
+  - Shephard, Neil
+  - Chib, Siddhartha
+  date: 1998-07
+  page-range: 361-393
+  url: https://academic.oup.com/restud/article-lookup/doi/10.1111/1467-937X.00050
+  serial-number:
+    doi: 10.1111/1467-937X.00050
+  parent:
+    type: periodical
+    title: Review of Economic Studies
+    issue: 3
+    volume: 65
+
+X5EXHWYZ:
+  type: article
+  title: The {Impact} of {Jumps} in {Volatility} and {Returns}
+  author:
+  - Eraker, Bjørn
+  - Johannes, Michael
+  - Polson, Nicholas
+  date: 2003-06
+  page-range: 1269-1300
+  url: https://onlinelibrary.wiley.com/doi/10.1111/1540-6261.00566
+  serial-number:
+    doi: 10.1111/1540-6261.00566
+  parent:
+    type: periodical
+    title: The Journal of Finance
+    issue: 3
+    volume: 58
+
+SMGPQARM:
+  type: article
+  title: Post-’87 Crash Fears in the {S&P} 500 Futures Option Market
+  author: Bates, David S.
+  date: 2000-01
+  page-range: 181-238
+  url: https://linkinghub.elsevier.com/retrieve/pii/S0304407699000214
+  serial-number:
+    doi: 10.1016/S0304-4076(99)00021-4
+  parent:
+    type: periodical
+    title: Journal of Econometrics
+    issue: 1–2
+    volume: 94
+
+O6PSKGWP:
+  type: misc
+  title: 'SMC^2: An Efficient Algorithm for Sequential Analysis of State-Space Models'
+  author:
+  - Chopin, Nicolas
+  - Jacob, Pierre E.
+  - Papaspiliopoulos, Omiros
+  date: 2012-01
+  publisher: arXiv
+  issue: arXiv:1101.1528
+  url: http://arxiv.org/abs/1101.1528
+
+YXJJD5Q3:
+  type: article
+  title: Weak Convergence and Optimal Scaling of Random Walk {Metropolis} Algorithms
+  author:
+  - Roberts, G. O.
+  - Gelman, A.
+  - Gilks, W. R.
+  date: 1997-02
+  page-range: 110-120
+  url: https://projecteuclid.org/journals/annals-of-applied-probability/volume-7/issue-1/Weak-convergence-and-optimal-scaling-of-random-walk-Metropolis-algorithms/10.1214/aoap/1034625254.full
+  serial-number:
+    doi: 10.1214/aoap/1034625254
+  parent:
+    type: periodical
+    title: The Annals of Applied Probability
+    issue: 1
+    volume: 7
+
+JTZBMJCC:
+  type: article
+  title: Comparing and Evaluating {Bayesian} Predictive Distributions of Asset Returns
+  author:
+  - Geweke, John
+  - Amisano, Gianni
+  date: 2010-04
+  page-range: 216-230
+  url: https://linkinghub.elsevier.com/retrieve/pii/S0169207009001757
+  serial-number:
+    doi: 10.1016/j.ijforecast.2009.10.007
+  parent:
+    type: periodical
+    title: International Journal of Forecasting
+    issue: 2
+    volume: 26

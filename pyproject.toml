@@ -1,0 +1,48 @@
+[project]
+name = "presfinal"
+version = "0.1.0"
+description = "ECE 693BZ final: SMC^2 for SVJ and SVCJ on S&P 500 daily returns"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "matplotlib>=3.9",
+    "torch>=2.4",
+    "yfinance>=0.2.50",
+    "typst>=0.13",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.6",
+    "basedpyright>=1.20",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "N", "NPY", "SIM", "RUF"]
+
+# svcj.py uses the paper's symbols (V, dV, rho_J, sigma_y, ...) on purpose, so N-rules are off there.
+[tool.ruff.lint.per-file-ignores]
+"src/svcj.py" = ["N802", "N803", "N806", "N815"]
+
+[tool.basedpyright]
+include = ["src"]
+pythonVersion = "3.13"
+typeCheckingMode = "recommended"
+reportMissingTypeStubs = false
+# numpy, pandas and torch stubs leave most array operations typed as Any or partially unknown.
+# Annotating each one would obscure the model code, so these rules are off. Errors stay on.
+reportAny = "none"
+reportUnknownMemberType = "none"
+reportUnknownArgumentType = "none"
+reportUnknownVariableType = "none"
+reportUnknownLambdaType = "none"
+reportUnknownParameterType = "none"
+reportUnusedCallResult = "none"
